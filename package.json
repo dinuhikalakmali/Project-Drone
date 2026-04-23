@@ -2,11 +2,12 @@
   "name": "backend",
   "version": "1.0.0",
   "type": "module",
-  "description": "",
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
@@ -21,5 +22,13 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dinuhikalakmali/Final-year-project.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dinuhikalakmali/Final-year-project/issues"
+  },
+  "homepage": "https://github.com/dinuhikalakmali/Final-year-project#readme"
 }
